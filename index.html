@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital ID</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="aurora" aria-hidden="true">
+  <span class="blob b1"></span>
+  <span class="blob b2"></span>
+  <span class="blob b3"></span>
+</div>
+
+<div class="stage">
+  <div class="lanyard"></div>
+
+  <div class="badge" id="badge">
+    <div class="clip">
+      <div class="clip-hole"></div>
+    </div>
+
+    <div class="holo-strip" id="holoStrip" aria-hidden="true">
+      <div class="glare" id="glare"></div>
+    </div>
+
+    <div class="badge-inner" id="badgeInner">
+      <div class="photo-ring">
+        <div class="photo-skeleton" id="photoSkeleton"></div>
+        <img id="userImage" alt="Profile photo"
+             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRhEtM2dJYwnEhJhT2TU81FZPEwgu0PIK-GCC2h2X4VUAafJ5ls9xn9eQ&s=10">
+      </div>
+
+      <p class="eyebrow">Digital ID · verified</p>
+      <h2 id="userName">John Doe</h2>
+
+      <div class="fields">
+        <div class="field" data-field>
+          <span class="label">Email</span>
+          <span class="value" id="userEmail">john.doe@example.com</span>
+        </div>
+        <div class="field" data-field>
+          <span class="label">Phone</span>
+          <span class="value" id="userPhone">+998 93 887 92 22</span>
+        </div>
+        <div class="field" data-field>
+          <span class="label">Location</span>
+          <span class="value" id="userLocation">Tashkent, Uzbekistan</span>
+        </div>
+        <div class="field" data-field>
+          <span class="label">Age</span>
+          <span class="value"><span id="userAge">23</span> yosh</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="barcode" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <button class="btn" id="shuffleBtn" onclick="changeUser()">
+    <span class="btn-label">Shuffle identity</span>
+  </button>
+  <p class="hint">bosing yoki bo'sh joy tugmasini bosing</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
